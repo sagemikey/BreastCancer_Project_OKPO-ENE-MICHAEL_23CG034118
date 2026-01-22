@@ -1,0 +1,6 @@
+Name: PAM DAVID
+Matric Number: 23CG034152
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model Persistence Method Used: Joblib
+Live URL: https://breastcancerprojectpamdavid23cg034152-fzhducr9uzwothqsinncsv.streamlit.app/
+GitHub Repository Link: https://github.com/dpam17/BreastCancer_Project_PAMDAVID_23CG034152
